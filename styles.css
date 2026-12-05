@@ -943,7 +943,7 @@ section:nth-child(even) { background:var(--paper2); backdrop-filter: blur(12px);
 .pub-list { display:grid; gap:0; }
 .pub-item {
   display:grid;
-  grid-template-columns:70px 1fr auto;
+  grid-template-columns:70px 1fr;
   gap:1.5rem;
   padding:2rem 0;
   border-bottom:1px solid var(--border);
@@ -994,15 +994,6 @@ section:nth-child(even) { background:var(--paper2); backdrop-filter: blur(12px);
   background:var(--blue-pale); color:var(--blue-mid);
   border:1px solid rgba(44,95,138,0.25);
 }
-.pub-badge {
-  font-family:'JetBrains Mono',monospace;
-  font-size:0.58rem; letter-spacing:0.1em; text-transform:uppercase;
-  padding:0.3rem 0.75rem; border-radius:2px;
-  white-space:nowrap; align-self:start; margin-top:0.2rem;
-}
-.badge-ieee { background:var(--blue); color:var(--paper); }
-.badge-conf { background:var(--gold); color:var(--paper); }
-
 /* ─── PROJECTS ─── */
 .projects-masonry {
   display:grid;
